@@ -1,6 +1,8 @@
-# Designing the Backend of a Social Media Automation Platform
+# System Design: Building a Social Media Automation Platform with Instagram Comment-to-DM Workflows
 
-A system design for a platform that helps content creators, entrepreneurs, and small agencies automatically reply to comments and direct messages (DMs). Using Instagram as the example, I describe the architecture, data model, reliability, and behavior under load, from creating an automation to finishing a conversation.
+> By [Sergei Petrov](https://github.com/Fatelon) · December 2026
+
+The platform helps content creators, entrepreneurs, and small agencies automatically reply to comments and direct messages (DMs). Using Instagram as the example, I describe the architecture, data model, reliability, and behavior under load, from creating an automation to finishing a conversation.
 
 This article explains the key decisions and the reasons behind them. It is not a full specification: the diagrams and API examples are simplified, and the calculations use an assumed load.
 
