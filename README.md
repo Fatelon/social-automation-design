@@ -156,7 +156,7 @@ The example is "pricing" from section 3: Sam writes a comment and later answers 
 - **Workers are stateless.** The state is stored in the conversation, so any worker can process the answer, even after a restart.
 - **Each event is processed in one transaction.** The email, the conversation, the queued messages, and the "event processed" mark are saved together.
 - **The DM goes first, then the reply under the post.** "Sent you a DM!" is published only after the DM has actually been sent.
-- **The bot recognizes Sam in DMs by ID.** Meta provides the person's Instagram-scoped ID both [with a comment](https://developers.facebook.com/documentation/instagram-platform/private-replies) and [with a DM](https://developers.facebook.com/documentation/instagram-platform/webhooks/examples). The documentation does not explicitly say that the two match, so this must be verified on a real account.
+- **The bot recognizes Sam in DMs by ID.** Meta provides the person's Instagram-scoped ID both [with a comment](https://developers.facebook.com/documentation/instagram-platform/private-replies) and [with a DM](https://developers.facebook.com/documentation/instagram-platform/webhooks/examples). Instagram also returns the recipient's ID when the first DM is sent. The bot saves it to the contact, so it can recognize Sam even if the two IDs differ. If the two IDs already belong to separate contacts, the contacts are merged.
 - **If Sam's email is already saved,** the bot sends the link right away. The [validators](#validators-before-sending) handle this.
 - **If Sam does not answer within 7 days after the question is sent,** the timeout check from the [architecture diagram](#2-architecture) closes the conversation.
 
@@ -336,7 +336,8 @@ erDiagram
   }
   contacts {
     id account_id
-    text instagram_user_id
+    text comment_user_id
+    text dm_user_id
     text email
     bool opted_out
   }
@@ -402,7 +403,7 @@ erDiagram
 | `accounts` | Instagram accounts and encrypted tokens | `instagram_id` |
 | `automations` | Automations and their status | — |
 | `automation_versions` | The settings from section 3 | `automation_id`, `version` |
-| `contacts` | People who wrote to the account, and their emails | `account_id`, `instagram_user_id` |
+| `contacts` | People who wrote to the account, and their emails | `account_id`, `comment_user_id`; `account_id`, `dm_user_id` |
 | `events` | Incoming comments and messages | `external_id` |
 | `runs` | Conversations | `automation_id`, `contact_id` for active ones in DMs |
 | `outbox` | Messages to Instagram and data for third-party services | `run_id`, `event_id`, `step`, `type` |
@@ -506,15 +507,7 @@ The decision should be revisited when measurements show that the queue has becom
 
 ### Monitoring
 
-| Metric | What it points to |
-|---|---|
-| Age of the oldest event for each user | Not enough workers, or isolation is broken |
-| Sending delay | The limit is reached, or Instagram is slow |
-| Share of errors and "unknown" statuses | A failure at Instagram or on the platform |
-| Events set aside | A bug in the code |
-| Accounts with no new events | The subscription was disabled, or access was revoked |
-
-Logs are linked by event ID, so the full path from a comment to a sent message can be traced.
+The two key metrics are the age of the oldest unprocessed event for each user and the time messages wait in the outbox. The first shows a lack of workers or broken isolation, and the second shows that the Instagram limit is reached. An alert is also raised when the share of "unknown" results grows. Logs are linked by event ID, so the full path from a comment to a sent message can be traced.
 
 ### Personal Data
 
@@ -522,13 +515,6 @@ Logs are linked by event ID, so the full path from a comment to a sent message c
 - Events are deleted after 30 days. Contacts are kept until the user deletes them or the person asks for their data to be deleted.
 - Emails and tokens are not written to logs.
 - AI receives only what it needs for the decision: the person's text, the message history, the post, and the automation settings. The person's name is not included, and personal data in the text is [replaced with placeholders](#preparing-text-for-the-model).
-
-### What to Verify Before Launch
-
-- Whether a person's ID is the same in a comment and in a DM.
-- How many events per second the database and pg-boss can handle.
-- Whether the delay grows for other users during one user's spike.
-- What happens when a worker stops at each stage of sending.
 
 ## 7. Tech Stack
 
