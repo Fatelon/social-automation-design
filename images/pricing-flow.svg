@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 1148" width="1090" height="1148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#222">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 1 10 5 0 9z" fill="#333"/></marker></defs>
+<rect width="1090" height="1148" fill="#fff"/>
+<line x1="78" y1="50" x2="78" y2="1094" stroke="#bbb"/>
+<line x1="288" y1="50" x2="288" y2="1094" stroke="#bbb"/>
+<line x1="468" y1="50" x2="468" y2="1094" stroke="#bbb"/>
+<line x1="848" y1="50" x2="848" y2="1094" stroke="#bbb"/>
+<line x1="1012" y1="50" x2="1012" y2="1094" stroke="#bbb"/>
+<line x1="78" y1="110" x2="286" y2="110" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="288" y1="166" x2="466" y2="166" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="468" y1="222" x2="846" y2="222" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="848" y1="334" x2="470" y2="334" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="468" y1="390" x2="1010" y2="390" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="1012" y1="446" x2="80" y2="446" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="1012" y1="502" x2="470" y2="502" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="1012" y1="558" x2="80" y2="558" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="78" y1="670" x2="286" y2="670" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="288" y1="726" x2="466" y2="726" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="468" y1="782" x2="846" y2="782" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="848" y1="894" x2="470" y2="894" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="468" y1="950" x2="1010" y2="950" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="1012" y1="1006" x2="80" y2="1006" stroke="#333" marker-end="url(#arrow)"/>
+<line x1="1012" y1="1062" x2="470" y2="1062" stroke="#333" marker-end="url(#arrow)"/>
+<rect x="3" y="10" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="78" y="36" text-anchor="middle" font-weight="600">Sam</text>
+<rect x="3" y="1094" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="78" y="1120" text-anchor="middle" font-weight="600">Sam</text>
+<rect x="213" y="10" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="288" y="36" text-anchor="middle" font-weight="600">Webhook</text>
+<rect x="213" y="1094" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="288" y="1120" text-anchor="middle" font-weight="600">Webhook</text>
+<rect x="393" y="10" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="468" y="36" text-anchor="middle" font-weight="600">Database</text>
+<rect x="393" y="1094" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="468" y="1120" text-anchor="middle" font-weight="600">Database</text>
+<rect x="773" y="10" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="848" y="36" text-anchor="middle" font-weight="600">Event worker</text>
+<rect x="773" y="1094" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="848" y="1120" text-anchor="middle" font-weight="600">Event worker</text>
+<rect x="937" y="10" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="1012" y="36" text-anchor="middle" font-weight="600">Sending worker</text>
+<rect x="937" y="1094" width="150" height="40" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+<text x="1012" y="1120" text-anchor="middle" font-weight="600">Sending worker</text>
+<rect x="103.6" y="72" width="158.8" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="183" y="93" text-anchor="middle">comment "pricing"</text>
+<rect x="307" y="128" width="142" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="378" y="149" text-anchor="middle">saves the event</text>
+<rect x="528.2" y="184" width="259.6" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="658" y="205" text-anchor="middle">event and account automations</text>
+<rect x="709.8" y="240" width="276.40000000000003" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="848" y="261" text-anchor="middle">the "pricing" condition matches</text>
+<rect x="465.2" y="296" width="385.6" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="658" y="317" text-anchor="middle">conversation "waiting for email", 2 messages</text>
+<rect x="669" y="352" width="142" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="740" y="373" text-anchor="middle">queued messages</text>
+<rect x="440.4" y="408" width="209.20000000000002" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="545" y="429" text-anchor="middle">DM "What's your email?"</text>
+<rect x="702.6" y="464" width="74.80000000000001" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="740" y="485" text-anchor="middle">DM sent</text>
+<rect x="381.6" y="520" width="326.8" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="545" y="541" text-anchor="middle">reply to the comment "Sent you a DM!"</text>
+<rect x="3" y="576" width="1084" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="545" y="597" text-anchor="middle">Sam answers in a minute or in three days</text>
+<rect x="103.6" y="632" width="158.8" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="183" y="653" text-anchor="middle">"sam@example.com"</text>
+<rect x="307" y="688" width="142" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="378" y="709" text-anchor="middle">saves the event</text>
+<rect x="511.4" y="744" width="293.2" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="658" y="765" text-anchor="middle">event and Sam's open conversation</text>
+<rect x="722.4" y="800" width="251.20000000000002" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="848" y="821" text-anchor="middle">expected an email, found one</text>
+<rect x="515.6" y="856" width="284.8" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="658" y="877" text-anchor="middle">saves the email, queues the link</text>
+<rect x="673.2" y="912" width="133.60000000000002" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="740" y="933" text-anchor="middle">queued message</text>
+<rect x="436.2" y="968" width="217.60000000000002" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="545" y="989" text-anchor="middle">DM with the pricing link</text>
+<rect x="593.4" y="1024" width="293.2" height="30" rx="3" fill="#fff" stroke="#ddd" stroke-width="0.75"/>
+<text x="740" y="1045" text-anchor="middle">link sent, conversation completed</text>
+</svg>
