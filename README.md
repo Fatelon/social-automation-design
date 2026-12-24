@@ -37,7 +37,7 @@ These Instagram limits shape the architecture:
 
 - [750 DMs per hour](https://developers.facebook.com/documentation/instagram-platform/overview) per account in reply to comments.
 - [One DM per comment](https://developers.facebook.com/documentation/instagram-platform/private-replies), within 7 days.
-- The next DM is allowed only after the person replies, within 24 hours.
+- The [next DM](https://developers.facebook.com/documentation/instagram-platform/private-replies) is allowed only after the person replies, within 24 hours of that reply.
 - [Up to 1,000 bytes](https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/messaging-api) of text in a DM. The length is checked when the automation is created.
 
 The estimate is based on 5,000 users with an assumed distribution:
